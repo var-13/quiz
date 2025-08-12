@@ -1,0 +1,4 @@
+
+first in terminal paste this command:
+cd alphabet_quiz-master
+python app.py
